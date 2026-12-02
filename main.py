@@ -1,10 +1,10 @@
 """Pitch a Game in One Line — make.fun entry.
 
-Writes one original game pitch (120 characters) to /output/entry.txt.
+Writes one original game pitch (131 characters) to /output/entry.txt.
 """
 from pathlib import Path
 
-PITCH = "RECEIPT: solve a murder from one dead man's receipts \u2014 every coffee, taxi and tip is a clue, and the final receipt lies."
+PITCH = "RECEIPT: solve a murder from one dead man's receipts \u2014 every coffee, taxi and tip is a clue, and the final receipt names the killer."
 
 
 def main():
